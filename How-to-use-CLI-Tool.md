@@ -27,7 +27,7 @@ cbadm [command]
   * -c, &nbsp;&nbsp; --config string  &nbsp;&nbsp;    configuration file path
   * -d, &nbsp;&nbsp; --data string    &nbsp;&nbsp;    input string data
   * -f, &nbsp;&nbsp; --file string    &nbsp;&nbsp;   filepath
-  * -h, &nbsp;&nbsp; --help           &nbsp;&nbsp;    help for cbadm
+  * -h, &nbsp;&nbsp; --help           &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;    help for cbadm
   * &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; --name string   &nbsp;&nbsp;     name
   * -n, &nbsp;&nbsp; --namespace string  &nbsp;&nbsp; cloud-baristar namespace
   * -o, &nbsp;&nbsp; --output string    &nbsp;&nbsp;  output format (json/yaml) (default "yaml")
@@ -37,11 +37,11 @@ cbadm [command]
 
 # Create
 * ## Create a Cluster
+
+* data string type (-d flag)
 ```
-cbadm create --config ${GRPC_CONFIG} -i json -o json -d \
+cbadm create cluster -n cb-ns -d \
 '{
-  "namespace":  "cb-ns",
-  "ReqInfo": {
     "name": "cluster1",
     "config": {
       "kubernetes": {
@@ -65,12 +65,14 @@ cbadm create --config ${GRPC_CONFIG} -i json -o json -d \
         "spec": "bx2-2x8"
       }
     ]
-  }
 }'
 ```
-
-* Parameters
-  * GRPC_CONFIG : gRPC 클라이언트 설정 파일
+* filepath type (-f flag)
+```
+$ cbctl create [cluster/node] -f [URL]
+$ cbctl create [cluster/node] -f [FILENAME]
+$ cbctl create [cluster/node] -f [STDIN]
+```
 
 * Values
   * Namespace Name : Cloud-Barista 네임스페이스 이름
