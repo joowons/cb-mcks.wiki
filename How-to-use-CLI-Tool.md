@@ -15,9 +15,9 @@ cbadm [command]
 ```
 * Available Commands:
   * completion  &nbsp; generate the autocompletion script for the specified shell
-  * config      &nbsp;&nbsp;&nbsp;  This is a configuration command
-  * create      &nbsp;&nbsp;&nbsp;  This is a create command
-  * delete      &nbsp;&nbsp;&nbsp;  This is a delete command
+  * config      &nbsp;&nbsp;&nbsp;&nbsp;  This is a configuration command
+  * create      &nbsp;&nbsp;&nbsp;&nbsp;  This is a create command
+  * delete      &nbsp;&nbsp;&nbsp;&nbsp;  This is a delete command
   * get         &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  This is a get command
   * healthy     &nbsp;&nbsp; This is a checking CB-MCKS's health command
   * help        &nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp; Help about any command
