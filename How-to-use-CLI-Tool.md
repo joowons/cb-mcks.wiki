@@ -28,7 +28,7 @@ cbadm [command]
   * -d, &nbsp;&nbsp; --data string        input string data
   * -f, &nbsp;&nbsp; --file string        filepath
   * -h, &nbsp;&nbsp; --help               help for cbadm
-  * &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; --name string        name
+  * &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; --name string        name
   * -n, &nbsp;&nbsp; --namespace string   cloud-baristar namespace
   * -o, &nbsp;&nbsp; --output string      output format (json/yaml) (default "yaml")
 
