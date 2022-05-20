@@ -35,8 +35,8 @@ cbadm [command]
 * Use "cbadm [command] --help" for more information about a command.
 
 
-## Create
-# Create a Cluster
+# Create
+## Create a Cluster
 ```
 cbadm create --config ${GRPC_CONFIG} -i json -o json -d \
 '{
