@@ -18,10 +18,10 @@ cbadm [command]
   * config      &nbsp;&nbsp;  This is a configuration command
   * create      &nbsp;&nbsp;  This is a create command
   * delete      &nbsp;&nbsp;  This is a delete command
-  * get         &nbsp;&nbsp;  This is a get command
-  * healthy     &nbsp; This is a checking CB-MCKS's health command
-  * help        &nbsp; Help about any command
-  * version     &nbsp; This is a command to check the version of cbadm
+  * get         &nbsp;&nbsp;&nbsp;&nbsp;  This is a get command
+  * healthy     &nbsp;&nbsp; This is a checking CB-MCKS's health command
+  * help        &nbsp;&nbsp; Help about any command
+  * version     &nbsp;&nbsp; This is a command to check the version of cbadm
 
 * Flags:
   * -c, --config string      configuration file path
