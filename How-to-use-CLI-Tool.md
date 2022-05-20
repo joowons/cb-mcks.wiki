@@ -14,14 +14,14 @@ $ chmod +x cbadm
 cbadm [command]
 ```
 * Available Commands:
-  * completion  generate the autocompletion script for the specified shell
-  * config      This is a configuration command
-  * create      This is a create command
-  * delete      This is a delete command
-  * get         This is a get command
-  * healthy     This is a checking CB-MCKS's health command
-  * help        Help about any command
-  * version     This is a command to check the version of cbadm
+  * completion  &nbsp; generate the autocompletion script for the specified shell
+  * config      &nbsp; This is a configuration command
+  * create      &nbsp; This is a create command
+  * delete      &nbsp; This is a delete command
+  * get         &nbsp; This is a get command
+  * healthy     &nbsp; This is a checking CB-MCKS's health command
+  * help        &nbsp; Help about any command
+  * version     &nbsp; This is a command to check the version of cbadm
 
 * Flags:
   * -c, --config string      configuration file path
