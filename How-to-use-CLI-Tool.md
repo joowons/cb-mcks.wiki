@@ -24,13 +24,13 @@ cbadm [command]
   * version     &nbsp;&nbsp; This is a command to check the version of cbadm
 
 * Flags:
-  * -c, --config string      configuration file path
-  * -d, --data string        input string data
-  * -f, --file string        filepath
-  * -h, --help               help for cbadm
-  *     --name string        name
-  * -n, --namespace string   cloud-baristar namespace
-  * -o, --output string      output format (json/yaml) (default "yaml")
+  * -c, &nbsp;&nbsp; --config string      configuration file path
+  * -d, &nbsp;&nbsp; --data string        input string data
+  * -f, &nbsp;&nbsp; --file string        filepath
+  * -h, &nbsp;&nbsp; --help               help for cbadm
+  *     &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; --name string        name
+  * -n, &nbsp;&nbsp; --namespace string   cloud-baristar namespace
+  * -o, &nbsp;&nbsp; --output string      output format (json/yaml) (default "yaml")
 
 * Use "cbadm [command] --help" for more information about a command.
 
