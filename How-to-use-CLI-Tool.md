@@ -4,6 +4,7 @@
 $ git clone https://github.com/cloud-barista/cb-mcks.git
 $ cd cb-mcks
 $ go build -o cbadm src/grpc-api/cbadm/cbadm.go
+$ mv ./cbadm /usr/local/bin/cbadm
 $ chmod +x cbadm
 ```
 
@@ -13,18 +14,23 @@ $ chmod +x cbadm
 cbadm [command]
 ```
 * Available Commands:
-  * cluster     This is a command for managing cluster
   * completion  generate the autocompletion script for the specified shell
-  * healthy     This is a command for checking CB-MCKS's health
+  * config      This is a configuration command
+  * create      This is a create command
+  * delete      This is a delete command
+  * get         This is a get command
+  * healthy     This is a checking CB-MCKS's health command
   * help        Help about any command
-  * node        This is a command for managing node
   * version     This is a command to check the version of cbadm
 
 * Flags:
-  * -c, --config string   config file (default "./grpc_conf.yaml")
-  * -h, --help            help for cbadm
-  * -i, --input string    input format (json/yaml) (default "yaml")
-  * -o, --output string   output format (json/yaml) (default "yaml")
+  * -c, --config string      configuration file path
+  * -d, --data string        input string data
+  * -f, --file string        filepath
+  * -h, --help               help for cbadm
+  *     --name string        name
+  * -n, --namespace string   cloud-baristar namespace
+  * -o, --output string      output format (json/yaml) (default "yaml")
 
 * Use "cbadm [command] --help" for more information about a command.
 
@@ -32,31 +38,31 @@ cbadm [command]
 ## Create a cluster
 
 ```
-cbadm cluster create --config ${GRPC_CONFIG} -i json -o json -d \
+cbadm create --config ${GRPC_CONFIG} -i json -o json -d \
 '{
-  "namespace":  "<Namespace Name>",
+  "namespace":  "cb-ns",
   "ReqInfo": {
-    "name": "<Cluster Name>",
+    "name": "cluster1",
     "config": {
       "kubernetes": {
-        "networkCni": "<Network CNI addon>",
-        "podCidr": "<Pod CIDR>",
-        "serviceCidr": "<Service CIDR>",
-        "serviceDnsDomain": "<Service DNS Domain>"
+        "networkCni": "canal",
+        "podCidr": "10.244.0.0/16",
+        "serviceCidr": "10.96.0.0/12",
+        "serviceDnsDomain": "cluster.local"
       }
     },
     "controlPlane": [
       {
-        "connection": "<Connection info. Name>",
-        "count": <Node Count>,
-        "spec": "<CSP Machine Spec.>"
+        "connection": "config-aws-ap-northeast-1",
+        "count": 3,
+        "spec": "t2.medium"
       }
     ],
     "worker": [
       {
-        "connection": "<Connection info. Name>",
-        "count": <Node Count>,
-        "spec": "<CSP Machine  Spec.>"
+        "connection": "config-ibm-jp-osa",
+        "count": 1,
+        "spec": "bx2-2x8"
       }
     ]
   }
