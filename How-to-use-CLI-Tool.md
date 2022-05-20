@@ -36,7 +36,7 @@ cbadm [command]
 
 
 # Create
-## Create a Cluster
+* ## Create a Cluster
 ```
 cbadm create --config ${GRPC_CONFIG} -i json -o json -d \
 '{
