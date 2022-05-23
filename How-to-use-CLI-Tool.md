@@ -127,7 +127,7 @@ $ cbadm create node --cluster cb-cluster -d \
 }'
 ```
 
-## GET
+## Get
 
 * Cluster
 ```
