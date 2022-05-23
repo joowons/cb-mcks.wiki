@@ -182,7 +182,8 @@ $ cbadm config view
 ```
 
 ```
-$ cbadm config add-context test1 \
+$ cbadm config add-context cfg1 \
+ --namespace cb-ns \
  --mcks_server_addr 127.0.0.1:50254 \
  --mcks_timeout 1000s \
  --mcks_endpoint localhost:6834 \
@@ -194,9 +195,12 @@ $ cbadm config add-context test1 \
  --spider_sample_rate 1  \
  --spider_service_name grpc_spider_client
 
-$ cbadm config get-context test1
-$ cbadm config delete-context test1
-$ cbadm config set-namespace ns1
+$ cbadm config get-context ${CONTEXT_NAME}
+$ cbadm config delete-context ${CONTEXT_NAME}
+
+$ cbadm config current-context
+$ cbadm config current-context ${CONTEXT_NAME}
+$ cbadm config set-namespace ${NAMESPACE_NAME}
 ```
 
 
