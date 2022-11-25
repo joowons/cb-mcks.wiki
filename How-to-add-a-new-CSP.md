@@ -1,6 +1,6 @@
 * 작업 순서
   1. 추가할 csp에 계정 생성 및 필요한 credential 생성
-   * <a href=https://github.com/cloud-barista/cb-spider/tree/master/api-runtime/rest-runtime/test/connect-config target="_blank">https://github.com/cloud-barista/cb-spider/tree/master/api-runtime/rest-runtime/test/connect-config
+   * <a href="https://github.com/cloud-barista/cb-spider/tree/master/api-runtime/rest-runtime/test/connect-config" target="_blank"> https://github.com/cloud-barista/cb-spider/tree/master/api-runtime/rest-runtime/test/connect-config
   2. 사용할 region 이나 spec 정보 확인
    * [https://github.com/cloud-barista/cb-tumblebug/blob/main/src/testclient/scripts/conf.env](https://github.com/cloud-barista/cb-tumblebug/blob/main/src/testclient/scripts/conf.env){:target="_blank"} 참고
 
