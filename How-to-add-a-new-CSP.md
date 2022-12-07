@@ -2,7 +2,7 @@
  1. 추가할 csp에 계정 생성 및 필요한 credential 생성
     * [https://github.com/cloud-barista/cb-spider/tree/master/api-runtime/rest-runtime/test/connect-config](https://github.com/cloud-barista/cb-spider/tree/master/api-runtime/rest-runtime/test/connect-config) 참고
 
- 2. 사용할 region 이나 spec 정보 확인
+ 2. 사용할 region 및 spec 정보 확인
     * [https://github.com/cloud-barista/cb-tumblebug/blob/main/src/testclient/scripts/conf.env](https://github.com/cloud-barista/cb-tumblebug/blob/main/src/testclient/scripts/conf.env) 참고
 
  3. 추가해야할 파일 목록 (위에서 확인한 정보를 바탕으로 아래 파일에 추가함 아래는 최근 추가한 NHNCLOUD 기준임)
