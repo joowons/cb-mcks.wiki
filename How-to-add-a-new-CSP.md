@@ -8,10 +8,13 @@
  3. 추가해야할 파일 목록 (위에서 확인한 정보를 바탕으로 아래 파일에 추가함 아래는 최근 추가한 NHNCLOUD 기준임)
     * docs/test -> conf.env
       - driver 등록 <br/>
-    <pre><code>export c_NHNCLOUD_DRIVER="nhncloud-driver-v1.0"</pre></code>
+    ```
+    export c_NHNCLOUD_DRIVER="nhncloud-driver-v1.0"
+    ```
     * docs/test -> batch-register-cloud-info.sh
       - credential 정보 기입 <br/>
-     <pre><code> # NHN Cloud
+     ```
+     # NHN Cloud
      export NHN_IDENTITY_ENDPOINT="https://api-identity.infrastructure.cloud.toast.com"
      export NHN_USERNAME="XXX@XXXXX.XXX"
      export NHN_PASSWORD="XXXXXX" 
@@ -20,7 +23,8 @@
      export NHN_REGION="KR1"
      export NHN_ZONE="kr-pub-a"
 
-     ./connectioninfo-create.sh NHNCLOUD </code></pre>
+     ./connectioninfo-create.sh NHNCLOUD 
+     ```
     * docs/test -> connectioninfo-create.sh
       - credential 정보를 등록하는 스크립트 추가
     * src/core/app -> const.go
