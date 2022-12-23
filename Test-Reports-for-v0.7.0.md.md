@@ -5,7 +5,7 @@
 - #### [Target MCKS] https://github.com/cloud-barista/cb-mcks/releases/tag/v0.7.1
 
 - #### [Target CSP] AWS, Azure, GCP, IBM, OpenStack, NCP VPC, NCP Classic, NHN Cloud 
-
+  - ##### alibaba - CreateVm 시 retrun 값이  "message":"no result" 로 vm생성실패로 인해 제외.
 - #### [Target Resources] Cluster create/delete, Node add/remove
 
 - #### [Test Tools] Test Scripts (REST API)
