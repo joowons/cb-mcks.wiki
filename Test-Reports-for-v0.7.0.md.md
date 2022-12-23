@@ -38,5 +38,5 @@ NHN Cloud | O | O | O | O | X | O | O | O
 
 | | AWS | Azure | GCP | IBM | OpenStack | NCP VPC | NCP Classic | NHN Cloud
 |-- | -- | -- | -- | -- | -- | -- | -- | --
-|Region/Zone | config-aws-ap-northeast-3 | config-azure-koreacentral | config-gcp-asia-northeast3 | config-ibm-jp-osa | config-openstack-regionone | config-ncpvpc-sgn | -config-ncp-kr | config-nhncloud-kr2 
+|Region/Zone | config-aws-ap-northeast-3 | config-azure-koreacentral | config-gcp-asia-northeast3 | config-ibm-jp-osa | config-openstack-regionone | config-ncpvpc-sgn | config-ncp-kr | config-nhncloud-kr2 
 |VM Spec | t3.medium | Standard_B2s | e2-standard-2 | bx2-2x8 | m1.large | SVR.VSVR.HICPU.C004.<br>M008.NET.SSD.B050.G002 | SPSVRSTAND000004 | m2.c4m8
